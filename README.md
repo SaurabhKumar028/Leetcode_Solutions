@@ -386,15 +386,18 @@ Working......
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0110-balanced-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0110-balanced-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0200-number-of-islands) |
 ## Binary Tree
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0110-balanced-binary-tree) |
+| [0111-minimum-depth-of-binary-tree](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 ## Union-Find
 |  |
 | ------- |
@@ -434,6 +437,7 @@ Working......
 ## Breadth-First Search
 |  |
 | ------- |
+| [0111-minimum-depth-of-binary-tree](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0322-coin-change) |
