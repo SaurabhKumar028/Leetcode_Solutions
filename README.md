@@ -101,6 +101,7 @@ Working......
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -150,6 +151,7 @@ Working......
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0048-rotate-image) |
 | [0062-unique-paths](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0062-unique-paths) |
@@ -205,6 +207,7 @@ Working......
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0012-integer-to-roman) |
 | [0041-first-missing-positive](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0041-first-missing-positive) |
 | [0073-set-matrix-zeroes](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0128-longest-consecutive-sequence) |
