@@ -18,6 +18,7 @@ Working......
 | [0064-minimum-path-sum](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0136-single-number) |
@@ -106,6 +107,7 @@ Working......
 | [0022-generate-parentheses](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0079-word-search](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0079-word-search) |
 | [0097-interleaving-string](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0125-valid-palindrome) |
@@ -393,6 +395,7 @@ Working......
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0079-word-search) |
 | [0110-balanced-binary-tree](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0200-number-of-islands](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0200-number-of-islands) |
@@ -412,6 +415,7 @@ Working......
 | [0048-rotate-image](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0048-rotate-image) |
 | [0064-minimum-path-sum](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0200-number-of-islands) |
 | [0835-image-overlap](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0835-image-overlap) |
 | [0931-minimum-falling-path-sum](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0931-minimum-falling-path-sum) |
@@ -493,6 +497,7 @@ Working......
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0079-word-search) |
 | [0301-remove-invalid-parentheses](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0301-remove-invalid-parentheses) |
 ## Binary Indexed Tree
 |  |
