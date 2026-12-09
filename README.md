@@ -35,6 +35,7 @@ Working......
 | [0238-product-of-array-except-self](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0300-longest-increasing-subsequence) |
+| [0303-range-sum-query-immutable](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0322-coin-change](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -190,6 +191,7 @@ Working......
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0155-min-stack) |
+| [0303-range-sum-query-immutable](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0622-design-circular-queue](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0622-design-circular-queue) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 ## Queue
@@ -358,6 +360,7 @@ Working......
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0238-product-of-array-except-self) |
+| [0303-range-sum-query-immutable](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0560-subarray-sum-equals-k](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/0724-find-pivot-index) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SaurabhKumar028/Leetcode_Solutions/tree/master/1352-product-of-the-last-k-numbers) |
